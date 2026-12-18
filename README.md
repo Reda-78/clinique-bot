@@ -8,4 +8,4 @@ Ma kaydirch tachkhis tibbi, ghir ma3lomat.
 
 Kifach tchghlo: `python chatbot.py`
 
-Chnou ghadi nzid: AI (Claude), w rbt m3a WhatsApp.
+Chnou ghadi nzid: AI (Claude), w rbt m3a Telegram.
