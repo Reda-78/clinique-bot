@@ -8,4 +8,8 @@ Ma kaydirch tachkhis tibbi, ghir ma3lomat.
 
 Kifach tchghlo: `python chatbot.py`
 
-Chnou ghadi nzid:Telegram:'python telegram_bot.py' (khass 'TELEGRAM_TOKEN' f environment).
+Version Telegram: `python telegram_bot.py` (khass `TELEGRAM_TOKEN` f environment)
+
+## Chnou ghadi nzid
+- AI (Claude) bach y-fhm l'jomal b tari9a zwina
+- Hosting 24/7
