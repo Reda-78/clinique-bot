@@ -8,4 +8,4 @@ Ma kaydirch tachkhis tibbi, ghir ma3lomat.
 
 Kifach tchghlo: `python chatbot.py`
 
-Chnou ghadi nzid:Telegram: python telegram_bot.py (khass TELEGRAM_TOKEN f environment).
+Chnou ghadi nzid:Telegram:'python telegram_bot.py' (khass 'TELEGRAM_TOKEN' f environment).
