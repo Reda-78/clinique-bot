@@ -3,6 +3,7 @@ Chatbot l 3iyada b Python
 - Tman dyal l'visite
 - Wa9t l'khdma
 - Rendez-vous
+- t9s ouarzazate et Casablanca 
 
 Ma kaydirch tachkhis tibbi, ghir ma3lomat.
 
