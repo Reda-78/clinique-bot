@@ -1,6 +1,9 @@
 import os
+import requests
 from telegram import Update
 from telegram.ext import Application, MessageHandler, filters, ContextTypes
+
+url = "https://api.open-meteo.com/v1/forecast"
 
 reponses = {
     "salam": {
@@ -21,14 +24,34 @@ reponses = {
     },
 }
 
+villes = {
+    "ouarzazate": (30.92, -6.89),
+    "casablanca": (33.57, -7.59),
+}
+
+
+def t9s(latitude, longitude):
+    params = {
+        "latitude": latitude,
+        "longitude": longitude,
+        "current_weather": "true",
+    }
+    r = requests.get(url, params=params, timeout=10)
+    data = r.json()
+    return data["current_weather"]["temperature"]
+
 
 def jawab(so2al):
     so2al = so2al.lower()
+    for ville, (lat, lon) in villes.items():
+        if ville in so2al:
+            temp = t9s(lat, lon)
+            return f"Daraja f {ville.capitalize()}: {temp}°C"
     for nom, info in reponses.items():
         for mot in info["mots"]:
             if mot in so2al:
                 return info["jawab"]
-    return "Smeh liya, ma fhmtch. Ktb: tman, wa9t, awla rdv"
+    return "Smeh liya, ma fhmtch. Ktb: tman, wa9t, rdv, awla t9s + smit mdina"
 
 
 async def repondre(update: Update, context: ContextTypes.DEFAULT_TYPE):
